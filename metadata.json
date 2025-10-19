@@ -1,0 +1,5 @@
+{
+  "name": "Art Fusion: Pollock Composer",
+  "description": "An interactive web application that allows you to create your own Jackson Pollock-inspired abstract backgrounds. You can then layer your own images on top, adjusting their position and size to compose a unique piece of digital art.",
+  "requestFramePermissions": []
+}
